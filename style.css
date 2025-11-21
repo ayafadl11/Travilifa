@@ -1,0 +1,37 @@
+body{
+    overflow-x: hidden;
+}
+
+main{
+    background-image: url("./509288876.webp");
+    height: 95vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.navbar-brand{
+    font-size: 2rem;
+    
+}
+
+.search{
+    width: 90%;
+}
+
+input:focus{
+    outline: none;
+}
+
+.about img{
+    width: 90%;
+}
+
+.top-dis
+,.rev{
+    text-align: center;
+}
+
+footer{
+    margin-top: 10%;
+} 
